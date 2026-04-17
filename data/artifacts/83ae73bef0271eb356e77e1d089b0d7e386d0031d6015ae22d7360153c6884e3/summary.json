@@ -1,0 +1,22 @@
+{
+  "file_name": "113.pdf",
+  "title": "Previous chemotherapy can cause PONV",
+  "year": "2023",
+  "research_problem": "Whether previous chemotherapy has an effect on PONV in breast cancer surgery",
+  "method": "Prospective observational study with 148 female ASA I/II patients (18–65 years, scheduled breast cancer surgery); anesthesia induced with propofol, remifentanil, rocuronium; maintained with sevoflurane, oxygen/air, remifentanil infusion; PONV assessed 2h and 2–24h post-op, classified by severity; data analyzed with SPSS 25.0",
+  "experiment_setup": "148 patients recruited (5 excluded, 143 analyzed); ASA I/II, 18–65, breast cancer surgery; anesthesia protocol as above; PONV severity classified as mild, moderate, severe; statistical analysis with SPSS 25.0",
+  "main_results": "Chemotherapy group had significantly increased PONV prevalence in 2–24 h post-op (p < 0.05)",
+  "innovations": "Investigating interaction between previous chemotherapy and PONV in breast cancer surgery, addressing knowledge gap in their interactions",
+  "limitations": "",
+  "reproducibility": "",
+  "keywords": "breast cancer, PONV, CINV",
+  "one_paragraph_summary": "This prospective observational study investigated if previous chemotherapy affects PONV in breast cancer surgery. 148 ASA I/II patients (18–65) with scheduled breast cancer surgery were recruited; 5 excluded, 143 analyzed. Anesthesia induced with propofol/remifentanil/rocuronium, maintained with sevoflurane. PONV was assessed 2h and 2–24h post-op, classified by severity. Chemotherapy group had higher PONV prevalence in 2–24h (p < 0.05), suggesting previous chemotherapy may be a risk factor for PONV.",
+  "status": "success",
+  "error_message": "",
+  "markdown_path": "E:\\02-zzh_github\\ResearchAssistent\\data\\artifacts\\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\\paper.md",
+  "summary_json_path": "E:\\02-zzh_github\\ResearchAssistent\\data\\artifacts\\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\\summary.json",
+  "extraction_source": "text",
+  "quality_score": 1.0,
+  "page_count": 2,
+  "created_at": "2026-04-17T03:35:04.093233"
+}
