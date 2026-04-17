@@ -234,3 +234,15 @@ openai.NotFoundError: Error code: 404 - {'error': {'code': 'InvalidEndpointOrMod
 2026-04-17 11:34:25 | INFO | research_assistant | Extraction decision: file_name=113.pdf source=text quality_score=1.000 use_ocr=False
 2026-04-17 11:35:04 | INFO | research_assistant | Paper processed successfully: file_name=113.pdf paper_id=1 summary_json=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\summary.json
 2026-04-17 11:35:04 | INFO | research_assistant | Paper processed successfully: file_name=113.pdf paper_id=1 summary_json=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\summary.json
+2026-04-17 17:02:11 | INFO | research_assistant | Generating summary: file_name=113.pdf paper_id=1 dimensions=1
+2026-04-17 17:02:11 | INFO | research_assistant | Reusing existing markdown: file_name=113.pdf markdown_path=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\paper.md
+2026-04-17 17:02:29 | INFO | research_assistant | Paper processed successfully: file_name=113.pdf paper_id=1 summary_json=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\summary.json
+2026-04-17 17:08:42 | INFO | research_assistant | Generating summary: file_name=113.pdf paper_id=1 dimensions=2
+2026-04-17 17:08:42 | INFO | research_assistant | Reusing existing markdown: file_name=113.pdf markdown_path=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\paper.md
+2026-04-17 17:08:57 | INFO | research_assistant | Paper processed successfully: file_name=113.pdf paper_id=1 summary_json=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\summary.json
+2026-04-17 17:23:11 | INFO | research_assistant | Generating summary: file_name=113.pdf paper_id=1 dimensions=1
+2026-04-17 17:23:11 | INFO | research_assistant | Reusing existing markdown: file_name=113.pdf markdown_path=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\paper.md
+2026-04-17 17:23:24 | INFO | research_assistant | Paper processed successfully: file_name=113.pdf paper_id=1 summary_json=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\summary.json
+2026-04-17 17:23:38 | INFO | research_assistant | Generating summary: file_name=113.pdf paper_id=1 dimensions=1
+2026-04-17 17:23:38 | INFO | research_assistant | Reusing existing markdown: file_name=113.pdf markdown_path=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\paper.md
+2026-04-17 17:23:52 | INFO | research_assistant | Paper processed successfully: file_name=113.pdf paper_id=1 summary_json=E:\02-zzh_github\ResearchAssistent\data\artifacts\83ae73bef0271eb356e77e1d089b0d7e386d0031d6015ae22d7360153c6884e3\summary.json
